@@ -1,4 +1,3 @@
-// ProductBonus.java
 public class Product_Bonus {
     private String name;
     private int stock;
@@ -21,3 +20,4 @@ public class Product_Bonus {
         System.out.println(name + " - Stock: " + stock);
     }
 }
+
